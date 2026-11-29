@@ -5896,6 +5896,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ],
     "manual_comps": [
@@ -8404,6 +8408,10 @@
             "label": "PSA 8"
           }
         ]
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ],
     "value_override": {
@@ -18895,6 +18903,18 @@
             "label": "Raw"
           }
         ]
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": [
+          {
+            "price": 43.0,
+            "date": "2026-11-28",
+            "url": "https://www.ebay.com/itm/820378672106",
+            "title": "1995-96 Skybox Premium - Electrified Michael Jordan Damaged #278",
+            "label": "Raw"
+          }
+        ]
       }
     ]
   },
@@ -26465,6 +26485,18 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": [
+          {
+            "price": 89.99,
+            "date": "2026-11-26",
+            "url": "https://www.ebay.com/itm/880120332668",
+            "title": "1993-94 Fleer Ultra - Michael Jordan #30 PSA 9",
+            "label": "PSA 9"
+          }
+        ]
       }
     ]
   },
@@ -29203,6 +29235,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ]
@@ -32580,6 +32616,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ],
     "manual_comps": [
@@ -34823,6 +34863,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ]
@@ -38524,6 +38568,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ]
@@ -44185,6 +44233,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ]
   },
@@ -47806,6 +47858,18 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": [
+          {
+            "price": 4.25,
+            "date": "2026-11-26",
+            "url": "https://www.ebay.com/itm/820381405705",
+            "title": "1999-00 Upper Deck MVP MJ Exclusives Michael Jordan #199 Bulls",
+            "label": "Raw"
+          }
+        ]
       }
     ]
   },
@@ -49670,6 +49734,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ]
   },
@@ -51533,6 +51601,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ]
@@ -55008,6 +55080,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ]
   },
@@ -58134,6 +58210,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ]
   },
@@ -60138,6 +60218,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ]
   },
@@ -61481,6 +61565,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ]
   },
@@ -62267,6 +62355,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ],
@@ -63074,6 +63166,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ],
     "manual_comps": [
@@ -63876,6 +63972,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ]
   },
@@ -64667,6 +64767,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ]
   },
@@ -65457,6 +65561,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ],
@@ -66280,6 +66388,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ]
@@ -67460,6 +67572,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ]
   },
@@ -68251,6 +68367,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ]
   },
@@ -69041,6 +69161,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ]
@@ -73423,6 +73547,25 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": [
+          {
+            "price": 2.99,
+            "date": "2026-11-28",
+            "url": "https://www.ebay.com/itm/336919908973",
+            "title": "1991-92 Fleer - Michael Jordan #29",
+            "label": "Raw"
+          },
+          {
+            "price": 5.97,
+            "date": "2026-11-27",
+            "url": "https://www.ebay.com/itm/960204489794",
+            "title": "1991-92 Fleer - Michael Jordan #29",
+            "label": "Raw"
+          }
+        ]
       }
     ]
   },
@@ -74217,6 +74360,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ]
@@ -75323,6 +75470,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ]
@@ -77327,6 +77478,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ]
   },
@@ -78121,6 +78276,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ]
@@ -84768,6 +84927,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ]
   },
@@ -85558,6 +85721,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ]
@@ -86361,6 +86528,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ],
@@ -87288,6 +87459,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ]
   },
@@ -88112,6 +88287,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ]
@@ -90094,6 +90273,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ],
     "manual_comps": [
@@ -91594,6 +91777,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ]
   },
@@ -92273,6 +92460,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ]
@@ -96466,6 +96657,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ],
     "manual_comps": [
@@ -98372,6 +98567,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ],
     "manual_comps": [
@@ -98766,6 +98965,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ],
@@ -99404,6 +99607,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ]
@@ -100239,6 +100446,10 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": []
       }
     ],
     "manual_comps": [
@@ -101040,6 +101251,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ]
@@ -102051,6 +102266,18 @@
       {
         "date": "2026-11-28",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
+        "pooled_sales": [
+          {
+            "price": 299.99,
+            "date": "2026-11-27",
+            "url": "https://www.ebay.com/itm/127922364237",
+            "title": "2020-21 NBA HOOPS #19 KOBE BRYANT \"SLAM\" GOLD HOLO FOIL SSP, LAKERS",
+            "label": "Raw"
+          }
+        ]
       }
     ]
   },
@@ -102845,6 +103072,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ],
@@ -103705,6 +103936,10 @@
       },
       {
         "date": "2026-11-28",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-11-29",
         "pooled_sales": []
       }
     ],
