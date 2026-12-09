@@ -5955,6 +5955,10 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ],
     "manual_comps": [
@@ -8506,6 +8510,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ],
@@ -19266,6 +19274,60 @@
             "label": "Raw"
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": [
+          {
+            "price": 86.0,
+            "date": "2026-12-08",
+            "url": "https://www.ebay.com/itm/377697044165",
+            "title": "1995-96 Skybox Premium Michael Jordan Electrified #278 Bulls",
+            "label": "Raw"
+          },
+          {
+            "price": 113.35,
+            "date": "2026-12-08",
+            "url": "https://www.ebay.com/itm/128229948541",
+            "title": "1995-96 Skybox Premium Michael Jordan Electrified #278 Bulls",
+            "label": "Raw"
+          },
+          {
+            "price": 138.0,
+            "date": "2026-12-08",
+            "url": "https://www.ebay.com/itm/128229789162",
+            "title": "1995-96 Skybox Premium Michael Jordan Electrified #278 Bulls",
+            "label": "Raw"
+          },
+          {
+            "price": 110.22,
+            "date": "2026-12-07",
+            "url": "https://www.ebay.com/itm/128226914933",
+            "title": "1995-96 Skybox Premium Michael Jordan Electrified #278 Bulls",
+            "label": "Raw"
+          },
+          {
+            "price": 115.5,
+            "date": "2026-12-07",
+            "url": "https://www.ebay.com/itm/377681655763",
+            "title": "1995-96 SkyBox Premium Electrified #278 Michael Jordan Insert Chicago Bulls HOF",
+            "label": "Raw"
+          },
+          {
+            "price": 282.0,
+            "date": "2026-12-07",
+            "url": "https://www.ebay.com/itm/128227427566",
+            "title": "1995-96 Skybox Premium Michael Jordan Electrified #278 Bulls PSA 8",
+            "label": "PSA 8"
+          },
+          {
+            "price": 182.5,
+            "date": "2026-12-07",
+            "url": "https://www.ebay.com/itm/407391809165",
+            "title": "1995-96 SkyBox Premium Michael Jordan #278 Electrified Bulls PSA 7",
+            "label": "PSA 7"
+          }
+        ]
       }
     ]
   },
@@ -26941,6 +27003,10 @@
             "label": "PSA 7"
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ]
   },
@@ -29723,6 +29789,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ]
@@ -33181,6 +33251,18 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": [
+          {
+            "price": 72.0,
+            "date": "2026-12-06",
+            "url": "https://www.ebay.com/itm/287766046681",
+            "title": "1998-99 Topps Chrome - Vince Carter #199 (RC)",
+            "label": "Raw"
+          }
+        ]
       }
     ],
     "manual_comps": [
@@ -35477,6 +35559,18 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": [
+          {
+            "price": 6.0,
+            "date": "2026-12-07",
+            "url": "https://www.ebay.com/itm/377696167403",
+            "title": "1998-99 Fleer Flair Showcase Vince Carter Rookie Row 3 RC #25 Raptors",
+            "label": "Raw"
+          }
+        ]
       }
     ]
   },
@@ -39230,6 +39324,18 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": [
+          {
+            "price": 123.51,
+            "date": "2026-12-07",
+            "url": "https://www.ebay.com/itm/128226927893",
+            "title": "1994-95 Topps Finest Jason Kidd Refractor Rookie RC #286 Mavericks",
+            "label": "Raw"
+          }
+        ]
       }
     ]
   },
@@ -44993,6 +45099,18 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": [
+          {
+            "price": 5.95,
+            "date": "2026-12-06",
+            "url": "https://www.ebay.com/itm/137989651615",
+            "title": "1992-93 Upper Deck Shaquille O'Neal (RC) Trade Card #1b | Orlando Magic",
+            "label": "Raw"
+          }
+        ]
       }
     ]
   },
@@ -48658,6 +48776,10 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ]
   },
@@ -50558,6 +50680,10 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ]
   },
@@ -52457,6 +52583,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ]
@@ -55968,6 +56098,10 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ]
   },
@@ -59138,6 +59272,18 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": [
+          {
+            "price": 20.5,
+            "date": "2026-12-08",
+            "url": "https://www.ebay.com/itm/366842642854",
+            "title": "1998-99 Hoops: #  4 PJ Kobe Bryant Pump Up the Jam NR-MINT",
+            "label": "Raw"
+          }
+        ]
       }
     ]
   },
@@ -61178,6 +61324,10 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ]
   },
@@ -62565,6 +62715,10 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ]
   },
@@ -63387,6 +63541,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ],
@@ -64230,6 +64388,10 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ],
     "manual_comps": [
@@ -65068,6 +65230,10 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ]
   },
@@ -65895,6 +66061,10 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ]
   },
@@ -66721,6 +66891,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ],
@@ -67588,6 +67762,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ]
@@ -68857,6 +69035,25 @@
             "label": "Raw"
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": [
+          {
+            "price": 21.5,
+            "date": "2026-12-09",
+            "url": "https://www.ebay.com/itm/128227836775",
+            "title": "SkyBox 1998-99 Skybox Premium Ninety Fine Kobe Bryant #205 Lakers NBA",
+            "label": "Raw"
+          },
+          {
+            "price": 21.0,
+            "date": "2026-12-06",
+            "url": "https://www.ebay.com/itm/137974232487",
+            "title": "1998-99 Skybox Premium - Ninety Fine Kobe Bryant #205",
+            "label": "Raw"
+          }
+        ]
       }
     ]
   },
@@ -69684,6 +69881,10 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ]
   },
@@ -70510,6 +70711,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ]
@@ -75033,6 +75238,39 @@
             "label": "Raw"
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": [
+          {
+            "price": 58.88,
+            "date": "2026-12-07",
+            "url": "https://www.ebay.com/itm/128226906074",
+            "title": "1991-92 Fleer Michael Jordan #29 Bulls PSA 9",
+            "label": "PSA 9"
+          },
+          {
+            "price": 9.5,
+            "date": "2026-12-07",
+            "url": "https://www.ebay.com/itm/128226828733",
+            "title": "1991-92 Fleer Michael Jordan #29 Bulls",
+            "label": "Raw"
+          },
+          {
+            "price": 1.91,
+            "date": "2026-12-07",
+            "url": "https://www.ebay.com/itm/377693588678",
+            "title": "1991-92 Fleer Michael Jordan #29 Bulls",
+            "label": "Raw"
+          },
+          {
+            "price": 2.01,
+            "date": "2026-12-07",
+            "url": "https://www.ebay.com/itm/377693588600",
+            "title": "1991-92 Fleer Michael Jordan #29 Bulls",
+            "label": "Raw"
+          }
+        ]
       }
     ]
   },
@@ -75863,6 +76101,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ]
@@ -77014,6 +77256,10 @@
             "label": "Raw"
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ]
   },
@@ -79077,6 +79323,18 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": [
+          {
+            "price": 81.5,
+            "date": "2026-12-06",
+            "url": "https://www.ebay.com/itm/128225899416",
+            "title": "2007-08 Topps Chrome Lebron James #23 Cavaliers",
+            "label": "Raw"
+          }
+        ]
       }
     ]
   },
@@ -79907,6 +80165,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ]
@@ -86806,6 +87068,39 @@
             "label": "Raw"
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": [
+          {
+            "price": 14.0,
+            "date": "2026-12-08",
+            "url": "https://www.ebay.com/itm/366842641354",
+            "title": "1992-93 Topps: #362 Shaquille O'Neal NR-MINT",
+            "label": "Raw"
+          },
+          {
+            "price": 5.5,
+            "date": "2026-12-07",
+            "url": "https://www.ebay.com/itm/336922609176",
+            "title": "1992-93 Topps SHAQUILLE O'NEAL #362 RC - Magic",
+            "label": "Raw"
+          },
+          {
+            "price": 9.98,
+            "date": "2026-12-07",
+            "url": "https://www.ebay.com/itm/900151814802",
+            "title": "Shaquille O'Neal 1992-93 Topps #362 Rookie Card RC Orlando Magic",
+            "label": "Raw"
+          },
+          {
+            "price": 426.0,
+            "date": "2026-12-07",
+            "url": "https://www.ebay.com/itm/377692286205",
+            "title": "1992-93 Topps Shaquille O'Neal Gold Rookie RC #362 Magic PSA 7 Auto Autograph 10",
+            "label": "PSA 7"
+          }
+        ]
       }
     ]
   },
@@ -87632,6 +87927,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ]
@@ -88471,6 +88770,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ],
@@ -89434,6 +89737,10 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ]
   },
@@ -90302,6 +90609,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ]
@@ -92320,6 +92631,10 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ],
     "manual_comps": [
@@ -93886,6 +94201,10 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ]
   },
@@ -94638,6 +94957,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ]
@@ -98921,6 +99244,10 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ],
     "manual_comps": [
@@ -100863,6 +101190,10 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ],
     "manual_comps": [
@@ -101293,6 +101624,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ],
@@ -102044,6 +102379,10 @@
             "label": "Raw"
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ]
   },
@@ -102914,6 +103253,10 @@
       {
         "date": "2026-12-08",
         "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": []
       }
     ],
     "manual_comps": [
@@ -103751,6 +104094,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ]
@@ -104822,6 +105169,18 @@
             "label": "PSA 9"
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "pooled_sales": [
+          {
+            "price": 330.0,
+            "date": "2026-12-08",
+            "url": "https://www.ebay.com/itm/128229793714",
+            "title": "2020-21 Panini Hoops Kobe Bryant Slam Holo #19 Lakers PSA 8.5",
+            "label": "PSA 8.5"
+          }
+        ]
       }
     ]
   },
@@ -105652,6 +106011,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ],
@@ -106571,6 +106934,10 @@
       },
       {
         "date": "2026-12-08",
+        "pooled_sales": []
+      },
+      {
+        "date": "2026-12-09",
         "pooled_sales": []
       }
     ],
